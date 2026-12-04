@@ -322,7 +322,7 @@ Quantum → because it uses quantum phenomena
 Quantus → because measurement is the verb
 Qubits are states.
 This system is syntax.
-
+Concept developed by Eric Lindau Thanks Chat GPT AI
 
 
 
